@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modify this file to customize your launch splash screen -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 투명 배경으로 설정하여 Flutter 앱의 로딩 화면이 바로 보이도록 -->
+    <item android:drawable="@android:color/transparent" />
+</layer-list>
